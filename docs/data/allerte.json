@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T23:00:42+00:00",
+ "aggiornato": "2026-12-02T07:27:53+00:00",
  "emesso_pioggia": "01/12/2026 14:15",
  "emesso_pioggia_data": "2026-12-01",
  "data_oggi": "2026-12-02",
@@ -7,7 +7,7 @@
  "fonte_pioggia": "Dipartimento della Protezione Civile",
  "fonte_pioggia_sigla": "dpc",
  "dpc_emesso": "01/12/2026 14:15",
- "cfr_emesso": "01/12/2026 10:54",
+ "cfr_emesso": null,
  "cfr_bollettino_piu_recente": null,
  "caldo_stagione_attiva": false,
  "caldo_citta_coperta": "Firenze",
