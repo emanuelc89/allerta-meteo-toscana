@@ -157,7 +157,7 @@
   },
   "Arno-Valdarno Sup.": {
    "comune": "Montevarchi",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -259,7 +259,7 @@
   },
   "Etruria": {
    "comune": "Campiglia Marittima",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -310,7 +310,7 @@
   },
   "Etruria-Costa Nord": {
    "comune": "Piombino",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -361,7 +361,7 @@
   },
   "Etruria-Costa Sud": {
    "comune": "Piombino",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -412,7 +412,7 @@
   },
   "Fiora e Albegna": {
    "comune": "Manciano",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -463,7 +463,7 @@
   },
   "Fiora e Albegna-Costa e Giglio": {
    "comune": "Orbetello",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -514,7 +514,7 @@
   },
   "Isole": {
    "comune": "Portoferraio",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -565,7 +565,7 @@
   },
   "Lunigiana": {
    "comune": "Aulla",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -718,7 +718,7 @@
   },
   "Ombrone Gr-Costa": {
    "comune": "Grosseto",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -769,7 +769,7 @@
   },
   "Ombrone Gr-Medio": {
    "comune": "Montalcino",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -922,7 +922,7 @@
   },
   "Serchio-Costa": {
    "comune": "Viareggio",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -959,8 +959,8 @@
      "data_descr": "Sabato",
      "min": 3,
      "max": 11,
-     "descrizione": "nuvoloso",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
+     "descrizione": "poco nuvoloso",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/poco_nuvoloso.png",
      "umidita_notte": 61,
      "umidita_giorno": 57,
      "humidex_notte": 1,
@@ -973,7 +973,7 @@
   },
   "Serchio-Garfagnana-Lima": {
    "comune": "Montecatini-Terme",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -1075,7 +1075,7 @@
   },
   "Valdarno Inf.": {
    "comune": "Empoli",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -1126,7 +1126,7 @@
   },
   "Valdelsa-Valdera": {
    "comune": "Poggibonsi",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -1177,7 +1177,7 @@
   },
   "Valdichiana": {
    "comune": "Arezzo",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -1228,7 +1228,7 @@
   },
   "Valtiberina": {
    "comune": "Sansepolcro",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
@@ -1279,7 +1279,7 @@
   },
   "Versilia": {
    "comune": "Massa",
-   "aggiornamento": "03/12/2026 09:16",
+   "aggiornamento": "03/12/2026 15:18",
    "giorni": [
     {
      "giorno": 1,
