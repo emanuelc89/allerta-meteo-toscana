@@ -112,7 +112,7 @@
      "giorno": 1,
      "data_descr": "Giovedì",
      "min": -4,
-     "max": -1,
+     "max": 7,
      "descrizione": "sereno",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/sereno.png",
      "umidita_notte": null,
