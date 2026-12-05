@@ -169,7 +169,7 @@
      "umidita_notte": null,
      "umidita_giorno": 72,
      "humidex_notte": null,
-     "humidex_giorno": 1,
+     "humidex_giorno": 0,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -832,7 +832,7 @@
      "umidita_notte": null,
      "umidita_giorno": 64,
      "humidex_notte": null,
-     "humidex_giorno": 3,
+     "humidex_giorno": 2,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
