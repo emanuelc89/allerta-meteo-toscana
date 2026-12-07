@@ -67,7 +67,7 @@
      "umidita_notte": null,
      "umidita_giorno": 53,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -106,7 +106,7 @@
   },
   "Arno-Firenze": {
    "comune": "Firenze",
-   "aggiornamento": "07/12/2026 08:02",
+   "aggiornamento": "07/12/2026 12:08",
    "giorni": [
     {
      "giorno": 1,
@@ -118,7 +118,7 @@
      "umidita_notte": null,
      "umidita_giorno": 68,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -628,7 +628,7 @@
      "umidita_notte": null,
      "umidita_giorno": 76,
      "humidex_notte": null,
-     "humidex_giorno": 2,
+     "humidex_giorno": 1,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -679,7 +679,7 @@
      "umidita_notte": null,
      "umidita_giorno": 89,
      "humidex_notte": null,
-     "humidex_giorno": 2,
+     "humidex_giorno": 3,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
