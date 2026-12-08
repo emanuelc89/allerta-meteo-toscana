@@ -112,7 +112,7 @@
      "giorno": 1,
      "data_descr": "Martedì",
      "min": -1,
-     "max": 7,
+     "max": 9,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
@@ -169,7 +169,7 @@
      "umidita_notte": null,
      "umidita_giorno": 85,
      "humidex_notte": null,
-     "humidex_giorno": 1,
+     "humidex_giorno": 2,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -475,7 +475,7 @@
      "umidita_notte": null,
      "umidita_giorno": 70,
      "humidex_notte": null,
-     "humidex_giorno": 3,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -730,7 +730,7 @@
      "umidita_notte": null,
      "umidita_giorno": 74,
      "humidex_notte": null,
-     "humidex_giorno": 4,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
