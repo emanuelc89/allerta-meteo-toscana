@@ -67,7 +67,7 @@
      "umidita_notte": null,
      "umidita_giorno": 89,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 13,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -118,7 +118,7 @@
      "umidita_notte": null,
      "umidita_giorno": 94,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 9,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -322,7 +322,7 @@
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 15,
+     "humidex_giorno": 14,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -373,7 +373,7 @@
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 15,
+     "humidex_giorno": 14,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
