@@ -1177,13 +1177,13 @@
   },
   "Valdichiana": {
    "comune": "Arezzo",
-   "aggiornamento": "11/12/2026 07:40",
+   "aggiornamento": "11/12/2026 16:01",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Venerdì",
      "min": 4,
-     "max": 12,
+     "max": 13,
      "descrizione": "pioggia debole",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_debole1.png",
      "umidita_notte": null,
