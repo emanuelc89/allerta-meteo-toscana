@@ -111,7 +111,7 @@
     {
      "giorno": 1,
      "data_descr": "Sabato",
-     "min": 4,
+     "min": 3,
      "max": 14,
      "descrizione": "sereno",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/sereno.png",
