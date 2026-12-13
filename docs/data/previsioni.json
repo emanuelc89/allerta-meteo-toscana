@@ -16,7 +16,7 @@
      "umidita_notte": null,
      "umidita_giorno": 71,
      "humidex_notte": null,
-     "humidex_giorno": 4,
+     "humidex_giorno": 3,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -112,7 +112,7 @@
      "giorno": 1,
      "data_descr": "Domenica",
      "min": 0,
-     "max": 5,
+     "max": 6,
      "descrizione": "coperto",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/coperto.png",
      "umidita_notte": null,
@@ -628,7 +628,7 @@
      "umidita_notte": null,
      "umidita_giorno": 86,
      "humidex_notte": null,
-     "humidex_giorno": 3,
+     "humidex_giorno": 2,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -883,7 +883,7 @@
      "umidita_notte": null,
      "umidita_giorno": 65,
      "humidex_notte": null,
-     "humidex_giorno": 3,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
