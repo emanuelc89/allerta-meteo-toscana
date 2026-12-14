@@ -4,19 +4,19 @@
  "zone": {
   "Arno-Casentino": {
    "comune": "Bibbiena",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": -1,
-     "max": 9,
-     "descrizione": "velato",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
+     "max": 8,
+     "descrizione": "nuvoloso",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 86,
      "humidex_notte": null,
-     "humidex_giorno": 4,
+     "humidex_giorno": 2,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -41,8 +41,8 @@
      "data_descr": "Mercoledì",
      "min": -1,
      "max": 10,
-     "descrizione": "sereno",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/sereno.png",
+     "descrizione": "velato",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": 76,
      "umidita_giorno": 81,
      "humidex_notte": -2,
@@ -55,15 +55,15 @@
   },
   "Arno-Costa": {
    "comune": "Livorno",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 7,
-     "max": 13,
-     "descrizione": "velato",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
+     "max": 14,
+     "descrizione": "poco nuvoloso",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/poco_nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 80,
      "humidex_notte": null,
@@ -106,19 +106,19 @@
   },
   "Arno-Firenze": {
    "comune": "Firenze",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 2,
-     "max": 12,
+     "max": 13,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -157,19 +157,19 @@
   },
   "Arno-Valdarno Sup.": {
    "comune": "Montevarchi",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 0,
-     "max": 9,
+     "max": 8,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 96,
      "humidex_notte": null,
-     "humidex_giorno": 2,
+     "humidex_giorno": 3,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -194,8 +194,8 @@
      "data_descr": "Mercoledì",
      "min": 0,
      "max": 10,
-     "descrizione": "nebbia",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nebbia.png",
+     "descrizione": "velato",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": 100,
      "umidita_giorno": 92,
      "humidex_notte": -1,
@@ -208,19 +208,19 @@
   },
   "Bisenzio e Ombrone Pt": {
    "comune": "Prato",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 3,
-     "max": 12,
+     "max": 13,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -667,13 +667,13 @@
   },
   "Ombrone Gr-Alto": {
    "comune": "Siena",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 2,
-     "max": 11,
+     "max": 7,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
@@ -820,19 +820,19 @@
   },
   "Reno": {
    "comune": "Pistoia",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 2,
-     "max": 12,
+     "max": 13,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -857,8 +857,8 @@
      "data_descr": "Mercoledì",
      "min": 0,
      "max": 12,
-     "descrizione": "poco nuvoloso",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/poco_nuvoloso.png",
+     "descrizione": "velato",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": 100,
      "umidita_giorno": 85,
      "humidex_notte": -1,
