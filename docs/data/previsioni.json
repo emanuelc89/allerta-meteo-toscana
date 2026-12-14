@@ -616,19 +616,19 @@
   },
   "Mugello-Val di Sieve": {
    "comune": "Pontassieve",
-   "aggiornamento": "14/12/2026 08:13",
+   "aggiornamento": "14/12/2026 14:52",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Lunedì",
      "min": 0,
-     "max": 10,
+     "max": 13,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 3,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -653,8 +653,8 @@
      "data_descr": "Mercoledì",
      "min": 0,
      "max": 11,
-     "descrizione": "foschia",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/foschia.png",
+     "descrizione": "velato",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": 96,
      "umidita_giorno": 89,
      "humidex_notte": -1,
