@@ -412,7 +412,7 @@
   },
   "Fiora e Albegna": {
    "comune": "Manciano",
-   "aggiornamento": "15/12/2026 08:09",
+   "aggiornamento": "15/12/2026 13:54",
    "giorni": [
     {
      "giorno": 1,
@@ -424,7 +424,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -616,19 +616,19 @@
   },
   "Mugello-Val di Sieve": {
    "comune": "Pontassieve",
-   "aggiornamento": "15/12/2026 08:09",
+   "aggiornamento": "15/12/2026 13:54",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 2,
      "max": 13,
-     "descrizione": "nebbia",
-     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nebbia.png",
+     "descrizione": "velato",
+     "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 2,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -667,7 +667,7 @@
   },
   "Ombrone Gr-Alto": {
    "comune": "Siena",
-   "aggiornamento": "15/12/2026 08:09",
+   "aggiornamento": "15/12/2026 13:54",
    "giorni": [
     {
      "giorno": 1,
