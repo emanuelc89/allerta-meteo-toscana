@@ -16,7 +16,7 @@
      "umidita_notte": null,
      "umidita_giorno": 93,
      "humidex_notte": null,
-     "humidex_giorno": 11,
+     "humidex_giorno": 10,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -67,7 +67,7 @@
      "umidita_notte": null,
      "umidita_giorno": 89,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 13,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -112,7 +112,7 @@
      "giorno": 1,
      "data_descr": "Mercoledì",
      "min": 1,
-     "max": 11,
+     "max": 10,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
@@ -169,7 +169,7 @@
      "umidita_notte": null,
      "umidita_giorno": 94,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -577,7 +577,7 @@
      "umidita_notte": null,
      "umidita_giorno": 88,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -628,7 +628,7 @@
      "umidita_notte": null,
      "umidita_giorno": 94,
      "humidex_notte": null,
-     "humidex_giorno": 7,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -781,7 +781,7 @@
      "umidita_notte": null,
      "umidita_giorno": 95,
      "humidex_notte": null,
-     "humidex_giorno": 7,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -832,7 +832,7 @@
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1240,7 +1240,7 @@
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
