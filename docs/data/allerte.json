@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-19T14:28:19+00:00",
+ "aggiornato": "2026-12-19T23:01:20+00:00",
  "emesso_pioggia": "19/12/2026 15:18",
  "emesso_pioggia_data": "2026-12-19",
- "data_oggi": "2026-12-19",
- "data_domani": "2026-12-20",
+ "data_oggi": "2026-12-20",
+ "data_domani": "2026-12-21",
  "fonte_pioggia": "Dipartimento della Protezione Civile",
  "fonte_pioggia_sigla": "dpc",
  "dpc_emesso": "19/12/2026 15:18",
@@ -14,190 +14,6 @@
  "caldo_zona_coperta": "Arno-Firenze",
  "fonte_caldo": "Ministero della Salute (dati estratti da onData)",
  "oggi": {
-  "Arno-Casentino": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Arno-Valdarno Sup.": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Arno-Firenze": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Valdarno Inf.": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Valdelsa-Valdera": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Arno-Costa": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Bisenzio e Ombrone Pt": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Valdichiana": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Etruria": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Etruria-Costa Nord": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Etruria-Costa Sud": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Fiora e Albegna": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Fiora e Albegna-Costa e Giglio": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Isole": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Lunigiana": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Mugello-Val di Sieve": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Ombrone Gr-Alto": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Ombrone Gr-Medio": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Ombrone Gr-Costa": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Reno": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Romagna-Toscana": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Serchio-Garfagnana-Lima": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Serchio-Lucca": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Serchio-Costa": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  },
-  "Valtiberina": {
-   "pioggia": "verde",
-   "idraulico": "verde",
-   "temporali": "verde",
-   "idrogeologico": "verde",
-   "caldo": null
-  },
-  "Versilia": {
-   "pioggia": "gialla",
-   "idraulico": "verde",
-   "temporali": "gialla",
-   "idrogeologico": "gialla",
-   "caldo": null
-  }
- },
- "domani": {
   "Arno-Casentino": {
    "pioggia": "verde",
    "idraulico": "verde",
@@ -380,5 +196,6 @@
    "idrogeologico": "arancione",
    "caldo": null
   }
- }
+ },
+ "domani": null
 }
