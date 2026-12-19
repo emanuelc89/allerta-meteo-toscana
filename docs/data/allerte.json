@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T23:01:22+00:00",
+ "aggiornato": "2026-12-19T12:35:47+00:00",
  "emesso_pioggia": "18/12/2026 14:47",
  "emesso_pioggia_data": "2026-12-18",
  "data_oggi": "2026-12-19",
@@ -7,8 +7,8 @@
  "fonte_pioggia": "Dipartimento della Protezione Civile",
  "fonte_pioggia_sigla": "dpc",
  "dpc_emesso": "18/12/2026 14:47",
- "cfr_emesso": "18/12/2026 12:22",
- "cfr_bollettino_piu_recente": null,
+ "cfr_emesso": "19/12/2026 13:30",
+ "cfr_bollettino_piu_recente": "19/12/2026 13:30",
  "caldo_stagione_attiva": false,
  "caldo_citta_coperta": "Firenze",
  "caldo_zona_coperta": "Arno-Firenze",
