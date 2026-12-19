@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T03:50:51+00:00",
+ "aggiornato": "2026-12-19T03:55:23+00:00",
  "fonte": "Centro Funzionale Regionale della Toscana (dati non validati)",
  "fonte_url": "https://www.cfr.toscana.it/monitoraggio/stazioni.php?type=idro",
  "nota": "Livelli e portate acquisiti in tempo reale, non sottoposti a validazione ufficiale (fonte CFR).",
@@ -19503,16 +19503,12 @@
     "delta_1h": 0.0,
     "delta_3h": 0.0,
     "delta_6h": 0.0,
-    "orario_lettura": "19/12 04.40",
+    "orario_lettura": "19/12 04.45",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 42.79391238,
     "lng": 11.24086818,
     "storico": [
-     [
-      "2026-12-19T00:40:00+01:00",
-      0.87
-     ],
      [
       "2026-12-19T00:45:00+01:00",
       0.87
@@ -19627,6 +19623,10 @@
      ],
      [
       "2026-12-19T04:40:00+01:00",
+      0.87
+     ],
+     [
+      "2026-12-19T04:45:00+01:00",
       0.87
      ]
     ]
@@ -24055,16 +24055,12 @@
     "delta_1h": -0.01,
     "delta_3h": -0.01,
     "delta_6h": 0.0,
-    "orario_lettura": "19/12 04.40",
+    "orario_lettura": "19/12 04.45",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 44.24278456,
     "lng": 10.00342804,
     "storico": [
-     [
-      "2026-12-19T00:40:00+01:00",
-      0.7
-     ],
      [
       "2026-12-19T00:45:00+01:00",
       0.7
@@ -24179,6 +24175,10 @@
      ],
      [
       "2026-12-19T04:40:00+01:00",
+      0.7
+     ],
+     [
+      "2026-12-19T04:45:00+01:00",
       0.7
      ]
     ]
@@ -25332,19 +25332,15 @@
     "soglia2": 3.2,
     "livello": 0.46,
     "portata": null,
-    "delta_1h": -0.03,
+    "delta_1h": -0.02,
     "delta_3h": -0.1,
     "delta_6h": 0.1,
-    "orario_lettura": "19/12 04.40",
-    "tendenza": "in diminuzione",
+    "orario_lettura": "19/12 04.45",
+    "tendenza": "stabile",
     "stato": "normale",
     "lat": 42.56784766,
     "lng": 11.23360022,
     "storico": [
-     [
-      "2026-12-19T00:40:00+01:00",
-      0.39
-     ],
      [
       "2026-12-19T00:45:00+01:00",
       0.42
@@ -25459,6 +25455,10 @@
      ],
      [
       "2026-12-19T04:40:00+01:00",
+      0.46
+     ],
+     [
+      "2026-12-19T04:45:00+01:00",
       0.46
      ]
     ]
@@ -26332,19 +26332,15 @@
     "soglia2": 4.5,
     "livello": 0.82,
     "portata": null,
-    "delta_1h": 0.0,
+    "delta_1h": 0.01,
     "delta_3h": 0.0,
     "delta_6h": -0.09,
-    "orario_lettura": "19/12 04.40",
+    "orario_lettura": "19/12 04.45",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 42.63807765,
     "lng": 11.45651832,
     "storico": [
-     [
-      "2026-12-19T00:40:00+01:00",
-      0.82
-     ],
      [
       "2026-12-19T00:45:00+01:00",
       0.85
@@ -26459,6 +26455,10 @@
      ],
      [
       "2026-12-19T04:40:00+01:00",
+      0.82
+     ],
+     [
+      "2026-12-19T04:45:00+01:00",
       0.82
      ]
     ]
@@ -27331,16 +27331,12 @@
     "delta_1h": 0.0,
     "delta_3h": 0.0,
     "delta_6h": 0.0,
-    "orario_lettura": "19/12 04.40",
+    "orario_lettura": "19/12 04.45",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 43.66902862,
     "lng": 12.04279807,
     "storico": [
-     [
-      "2026-12-19T00:40:00+01:00",
-      -0.07
-     ],
      [
       "2026-12-19T00:45:00+01:00",
       -0.07
@@ -27455,6 +27451,10 @@
      ],
      [
       "2026-12-19T04:40:00+01:00",
+      -0.07
+     ],
+     [
+      "2026-12-19T04:45:00+01:00",
       -0.07
      ]
     ]
