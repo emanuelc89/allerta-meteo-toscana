@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T12:22:06+00:00",
+ "aggiornato": "2026-12-21T12:28:05+00:00",
  "fonte": "Centro Funzionale Regionale della Toscana (dati non validati)",
  "fonte_url": "https://www.cfr.toscana.it/monitoraggio/stazioni.php?type=idro",
  "nota": "Livelli e portate acquisiti in tempo reale, non sottoposti a validazione ufficiale (fonte CFR).",
@@ -8120,21 +8120,17 @@
     "zona_nome": "Bisenzio e Ombrone Pt",
     "soglia1": 2.0,
     "soglia2": 2.8,
-    "livello": 1.3,
-    "portata": 18.7,
-    "delta_1h": -0.03,
-    "delta_3h": -0.07,
-    "delta_6h": -0.18,
-    "orario_lettura": "21/12 13.10",
-    "tendenza": "in diminuzione",
+    "livello": 1.31,
+    "portata": 18.8,
+    "delta_1h": -0.01,
+    "delta_3h": -0.06,
+    "delta_6h": -0.17,
+    "orario_lettura": "21/12 13.15",
+    "tendenza": "stabile",
     "stato": "normale",
     "lat": 43.9198062,
     "lng": 10.89592503,
     "storico": [
-     [
-      "2026-12-21T10:20:00+01:00",
-      1.37
-     ],
      [
       "2026-12-21T10:25:00+01:00",
       1.38
@@ -8250,6 +8246,10 @@
      [
       "2026-12-21T13:10:00+01:00",
       1.3
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
+      1.31
      ]
     ]
    },
@@ -13808,19 +13808,15 @@
     "soglia2": null,
     "livello": -0.04,
     "portata": null,
-    "delta_1h": -0.01,
+    "delta_1h": 0.01,
     "delta_3h": -0.02,
     "delta_6h": -0.05,
-    "orario_lettura": "21/12 13.10",
+    "orario_lettura": "21/12 13.15",
     "tendenza": "stabile",
     "stato": null,
     "lat": null,
     "lng": null,
     "storico": [
-     [
-      "2026-12-21T10:20:00+01:00",
-      -0.01
-     ],
      [
       "2026-12-21T10:25:00+01:00",
       -0.01
@@ -13935,6 +13931,10 @@
      ],
      [
       "2026-12-21T13:10:00+01:00",
+      -0.04
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
       -0.04
      ]
     ]
@@ -15233,16 +15233,12 @@
     "delta_1h": -0.01,
     "delta_3h": -0.02,
     "delta_6h": -0.05,
-    "orario_lettura": "21/12 13.10",
+    "orario_lettura": "21/12 13.15",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 43.07273466,
     "lng": 10.71237279,
     "storico": [
-     [
-      "2026-12-21T10:20:00+01:00",
-      0.71
-     ],
      [
       "2026-12-21T10:25:00+01:00",
       0.71
@@ -15357,6 +15353,10 @@
      ],
      [
       "2026-12-21T13:10:00+01:00",
+      0.69
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
       0.69
      ]
     ]
@@ -15943,16 +15943,12 @@
     "delta_1h": -0.01,
     "delta_3h": -0.02,
     "delta_6h": -0.01,
-    "orario_lettura": "21/12 13.10",
+    "orario_lettura": "21/12 13.15",
     "tendenza": "stabile",
     "stato": null,
     "lat": 43.26802104,
     "lng": 10.91256201,
     "storico": [
-     [
-      "2026-12-21T10:20:00+01:00",
-      0.61
-     ],
      [
       "2026-12-21T10:25:00+01:00",
       0.61
@@ -16067,6 +16063,10 @@
      ],
      [
       "2026-12-21T13:10:00+01:00",
+      0.59
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
       0.59
      ]
     ]
@@ -24908,17 +24908,13 @@
     "portata": null,
     "delta_1h": -0.01,
     "delta_3h": -0.01,
-    "delta_6h": 0.0,
-    "orario_lettura": "21/12 13.00",
+    "delta_6h": -0.01,
+    "orario_lettura": "21/12 13.15",
     "tendenza": "stabile",
     "stato": null,
     "lat": 42.43647204,
     "lng": 11.20674301,
     "storico": [
-     [
-      "2026-12-21T05:45:00+01:00",
-      0.14
-     ],
      [
       "2026-12-21T06:00:00+01:00",
       0.14
@@ -25034,6 +25030,10 @@
      [
       "2026-12-21T13:00:00+01:00",
       0.14
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
+      0.14
      ]
     ]
    },
@@ -25046,21 +25046,17 @@
     "zona_nome": "Fiora e Albegna-Costa e Giglio",
     "soglia1": null,
     "soglia2": null,
-    "livello": 0.09,
+    "livello": 0.11,
     "portata": null,
-    "delta_1h": -0.01,
-    "delta_3h": -0.05,
-    "delta_6h": -0.15,
-    "orario_lettura": "21/12 13.00",
-    "tendenza": "stabile",
+    "delta_1h": 0.03,
+    "delta_3h": -0.01,
+    "delta_6h": -0.14,
+    "orario_lettura": "21/12 13.15",
+    "tendenza": "in aumento",
     "stato": null,
     "lat": 42.43205404,
     "lng": 11.16731701,
     "storico": [
-     [
-      "2026-12-21T05:45:00+01:00",
-      0.24
-     ],
      [
       "2026-12-21T06:00:00+01:00",
       0.25
@@ -25176,6 +25172,10 @@
      [
       "2026-12-21T13:00:00+01:00",
       0.09
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
+      0.11
      ]
     ]
    },
@@ -25190,19 +25190,15 @@
     "soglia2": null,
     "livello": 0.16,
     "portata": null,
-    "delta_1h": -0.01,
-    "delta_3h": -0.04,
-    "delta_6h": -0.18,
-    "orario_lettura": "21/12 13.00",
+    "delta_1h": 0.0,
+    "delta_3h": -0.02,
+    "delta_6h": -0.19,
+    "orario_lettura": "21/12 13.15",
     "tendenza": "stabile",
     "stato": null,
     "lat": 42.42518104,
     "lng": 11.27390001,
     "storico": [
-     [
-      "2026-12-21T05:45:00+01:00",
-      0.3
-     ],
      [
       "2026-12-21T06:00:00+01:00",
       0.32
@@ -25317,6 +25313,10 @@
      ],
      [
       "2026-12-21T13:00:00+01:00",
+      0.16
+     ],
+     [
+      "2026-12-21T13:15:00+01:00",
       0.16
      ]
     ]
