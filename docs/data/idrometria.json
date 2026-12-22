@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T05:31:04+00:00",
+ "aggiornato": "2026-12-22T05:34:07+00:00",
  "fonte": "Centro Funzionale Regionale della Toscana (dati non validati)",
  "fonte_url": "https://www.cfr.toscana.it/monitoraggio/stazioni.php?type=idro",
  "nota": "Livelli e portate acquisiti in tempo reale, non sottoposti a validazione ufficiale (fonte CFR).",
@@ -24050,21 +24050,17 @@
     "zona_nome": "Lunigiana",
     "soglia1": 2.5,
     "soglia2": 3.5,
-    "livello": 0.65,
+    "livello": 0.69,
     "portata": null,
-    "delta_1h": -0.04,
+    "delta_1h": 0.01,
     "delta_3h": 0.01,
-    "delta_6h": -0.05,
-    "orario_lettura": "22/12 06.15",
-    "tendenza": "in diminuzione",
+    "delta_6h": 0.05,
+    "orario_lettura": "22/12 06.20",
+    "tendenza": "stabile",
     "stato": "normale",
     "lat": 44.24278456,
     "lng": 10.00342804,
     "storico": [
-     [
-      "2026-12-22T02:45:00+01:00",
-      0.71
-     ],
      [
       "2026-12-22T02:55:00+01:00",
       0.7
@@ -24180,6 +24176,10 @@
      [
       "2026-12-22T06:15:00+01:00",
       0.65
+     ],
+     [
+      "2026-12-22T06:20:00+01:00",
+      0.69
      ]
     ]
    },
@@ -27331,16 +27331,12 @@
     "delta_1h": 0.0,
     "delta_3h": 0.0,
     "delta_6h": 0.0,
-    "orario_lettura": "22/12 06.15",
+    "orario_lettura": "22/12 06.20",
     "tendenza": "stabile",
     "stato": "normale",
     "lat": 43.66902862,
     "lng": 12.04279807,
     "storico": [
-     [
-      "2026-12-22T02:55:00+01:00",
-      -0.08
-     ],
      [
       "2026-12-22T03:05:00+01:00",
       -0.08
@@ -27455,6 +27451,10 @@
      ],
      [
       "2026-12-22T06:15:00+01:00",
+      -0.08
+     ],
+     [
+      "2026-12-22T06:20:00+01:00",
       -0.08
      ]
     ]
