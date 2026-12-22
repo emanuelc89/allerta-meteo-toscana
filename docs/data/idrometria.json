@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T08:49:03+00:00",
+ "aggiornato": "2026-12-22T08:52:05+00:00",
  "fonte": "Centro Funzionale Regionale della Toscana (dati non validati)",
  "fonte_url": "https://www.cfr.toscana.it/monitoraggio/stazioni.php?type=idro",
  "nota": "Livelli e portate acquisiti in tempo reale, non sottoposti a validazione ufficiale (fonte CFR).",
@@ -24767,16 +24767,12 @@
     "delta_1h": 0.0,
     "delta_3h": 0.01,
     "delta_6h": 0.01,
-    "orario_lettura": "22/12 09.30",
+    "orario_lettura": "22/12 09.45",
     "tendenza": "stabile",
     "stato": null,
     "lat": 42.48087404,
     "lng": 11.19804401,
     "storico": [
-     [
-      "2026-12-22T02:15:00+01:00",
-      0.15
-     ],
      [
       "2026-12-22T02:30:00+01:00",
       0.15
@@ -24891,6 +24887,10 @@
      ],
      [
       "2026-12-22T09:30:00+01:00",
+      0.16
+     ],
+     [
+      "2026-12-22T09:45:00+01:00",
       0.16
      ]
     ]
