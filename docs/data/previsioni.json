@@ -4,7 +4,7 @@
  "zone": {
   "Arno-Casentino": {
    "comune": "Bibbiena",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -16,7 +16,7 @@
      "umidita_notte": null,
      "umidita_giorno": 95,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -24,7 +24,7 @@
     {
      "giorno": 2,
      "data_descr": "Mercoledì",
-     "min": 2,
+     "min": 1,
      "max": 8,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
@@ -55,19 +55,19 @@
   },
   "Arno-Costa": {
    "comune": "Livorno",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
-     "min": 8,
-     "max": 12,
+     "min": 9,
+     "max": 13,
      "descrizione": "pioggia debole",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_debole1.png",
      "umidita_notte": null,
      "umidita_giorno": 80,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 11,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -106,7 +106,7 @@
   },
   "Arno-Firenze": {
    "comune": "Firenze",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -118,7 +118,7 @@
      "umidita_notte": null,
      "umidita_giorno": 94,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -157,19 +157,19 @@
   },
   "Arno-Valdarno Sup.": {
    "comune": "Montevarchi",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
-     "min": 5,
-     "max": 9,
+     "min": 4,
+     "max": 10,
      "descrizione": "coperto",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/coperto.png",
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -177,7 +177,7 @@
     {
      "giorno": 2,
      "data_descr": "Mercoledì",
-     "min": 3,
+     "min": 2,
      "max": 10,
      "descrizione": "velato",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/stratificata2.png",
@@ -208,7 +208,7 @@
   },
   "Bisenzio e Ombrone Pt": {
    "comune": "Prato",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -220,7 +220,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -259,19 +259,19 @@
   },
   "Etruria": {
    "comune": "Campiglia Marittima",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 7,
-     "max": 11,
+     "max": 13,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 82,
      "humidex_notte": null,
-     "humidex_giorno": 11,
+     "humidex_giorno": 10,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -310,13 +310,13 @@
   },
   "Etruria-Costa Nord": {
    "comune": "Piombino",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 9,
-     "max": 13,
+     "max": 15,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
@@ -361,13 +361,13 @@
   },
   "Etruria-Costa Sud": {
    "comune": "Piombino",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 9,
-     "max": 13,
+     "max": 15,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
@@ -412,19 +412,19 @@
   },
   "Fiora e Albegna": {
    "comune": "Manciano",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 5,
-     "max": 12,
+     "max": 14,
      "descrizione": "pioggia debole e schiarite",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_sole3.png",
      "umidita_notte": null,
      "umidita_giorno": 76,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -463,19 +463,19 @@
   },
   "Fiora e Albegna-Costa e Giglio": {
    "comune": "Orbetello",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 7,
-     "max": 13,
+     "max": 15,
      "descrizione": "pioggia debole e schiarite",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_sole3.png",
      "umidita_notte": null,
      "umidita_giorno": 76,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 11,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -490,7 +490,7 @@
      "umidita_notte": 90,
      "umidita_giorno": 83,
      "humidex_notte": 8,
-     "humidex_giorno": 8,
+     "humidex_giorno": 9,
      "humidex_notte_etichetta": "nessun disagio",
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -514,19 +514,19 @@
   },
   "Isole": {
    "comune": "Portoferraio",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 7,
-     "max": 12,
+     "max": 15,
      "descrizione": "pioggia e schiarite",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_sole2.png",
      "umidita_notte": null,
      "umidita_giorno": 83,
      "humidex_notte": null,
-     "humidex_giorno": 14,
+     "humidex_giorno": 12,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -565,7 +565,7 @@
   },
   "Lunigiana": {
    "comune": "Aulla",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -577,7 +577,7 @@
      "umidita_notte": null,
      "umidita_giorno": 88,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -616,7 +616,7 @@
   },
   "Mugello-Val di Sieve": {
    "comune": "Pontassieve",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -667,19 +667,19 @@
   },
   "Ombrone Gr-Alto": {
    "comune": "Siena",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 5,
-     "max": 9,
+     "max": 11,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -718,19 +718,19 @@
   },
   "Ombrone Gr-Costa": {
    "comune": "Grosseto",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 6,
-     "max": 13,
+     "max": 15,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 84,
      "humidex_notte": null,
-     "humidex_giorno": 11,
+     "humidex_giorno": 10,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -769,19 +769,19 @@
   },
   "Ombrone Gr-Medio": {
    "comune": "Montalcino",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 5,
-     "max": 8,
+     "max": 10,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 7,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -820,7 +820,7 @@
   },
   "Reno": {
    "comune": "Pistoia",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -832,7 +832,7 @@
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -871,7 +871,7 @@
   },
   "Romagna-Toscana": {
    "comune": "Firenzuola",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -883,7 +883,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -922,19 +922,19 @@
   },
   "Serchio-Costa": {
    "comune": "Viareggio",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
      "min": 7,
-     "max": 11,
+     "max": 12,
      "descrizione": "pioggia debole",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/pioggia_debole1.png",
      "umidita_notte": null,
      "umidita_giorno": 73,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -973,7 +973,7 @@
   },
   "Serchio-Garfagnana-Lima": {
    "comune": "Montecatini-Terme",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -985,7 +985,7 @@
      "umidita_notte": null,
      "umidita_giorno": 95,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1024,7 +1024,7 @@
   },
   "Serchio-Lucca": {
    "comune": "Lucca",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -1036,7 +1036,7 @@
      "umidita_notte": null,
      "umidita_giorno": 95,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1075,7 +1075,7 @@
   },
   "Valdarno Inf.": {
    "comune": "Empoli",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -1087,7 +1087,7 @@
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1126,7 +1126,7 @@
   },
   "Valdelsa-Valdera": {
    "comune": "Poggibonsi",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -1138,7 +1138,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1177,19 +1177,19 @@
   },
   "Valdichiana": {
    "comune": "Arezzo",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
-     "min": 5,
-     "max": 9,
+     "min": 4,
+     "max": 10,
      "descrizione": "nuvoloso",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/nuvoloso.png",
      "umidita_notte": null,
      "umidita_giorno": 88,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1228,19 +1228,19 @@
   },
   "Valtiberina": {
    "comune": "Sansepolcro",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
      "data_descr": "Martedì",
-     "min": 4,
+     "min": 3,
      "max": 9,
      "descrizione": "coperto",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/coperto.png",
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1248,7 +1248,7 @@
     {
      "giorno": 2,
      "data_descr": "Mercoledì",
-     "min": 2,
+     "min": 1,
      "max": 11,
      "descrizione": "coperto",
      "icona_url": "https://www.lamma.toscana.it/previ/ita/xml/comuni_web/simboli_grandi/coperto.png",
@@ -1279,7 +1279,7 @@
   },
   "Versilia": {
    "comune": "Massa",
-   "aggiornamento": "22/12/2026 07:39",
+   "aggiornamento": "22/12/2026 13:43",
    "giorni": [
     {
      "giorno": 1,
@@ -1291,7 +1291,7 @@
      "umidita_notte": null,
      "umidita_giorno": 80,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 9,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
