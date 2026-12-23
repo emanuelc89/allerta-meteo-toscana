@@ -67,7 +67,7 @@
      "umidita_notte": null,
      "umidita_giorno": 67,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 9,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -208,7 +208,7 @@
   },
   "Bisenzio e Ombrone Pt": {
    "comune": "Prato",
-   "aggiornamento": "23/12/2026 07:55",
+   "aggiornamento": "23/12/2026 14:31",
    "giorni": [
     {
      "giorno": 1,
@@ -220,7 +220,7 @@
      "umidita_notte": null,
      "umidita_giorno": 70,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -322,7 +322,7 @@
      "umidita_notte": null,
      "umidita_giorno": 77,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 11,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -373,7 +373,7 @@
      "umidita_notte": null,
      "umidita_giorno": 77,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 11,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -475,7 +475,7 @@
      "umidita_notte": null,
      "umidita_giorno": 88,
      "humidex_notte": null,
-     "humidex_giorno": 12,
+     "humidex_giorno": 11,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -577,7 +577,7 @@
      "umidita_notte": null,
      "umidita_giorno": 70,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -616,7 +616,7 @@
   },
   "Mugello-Val di Sieve": {
    "comune": "Pontassieve",
-   "aggiornamento": "23/12/2026 07:55",
+   "aggiornamento": "23/12/2026 14:31",
    "giorni": [
     {
      "giorno": 1,
@@ -628,7 +628,7 @@
      "umidita_notte": null,
      "umidita_giorno": 86,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -667,7 +667,7 @@
   },
   "Ombrone Gr-Alto": {
    "comune": "Siena",
-   "aggiornamento": "23/12/2026 07:55",
+   "aggiornamento": "23/12/2026 14:31",
    "giorni": [
     {
      "giorno": 1,
@@ -679,7 +679,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -730,7 +730,7 @@
      "umidita_notte": null,
      "umidita_giorno": 78,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -781,7 +781,7 @@
      "umidita_notte": null,
      "umidita_giorno": 91,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -832,7 +832,7 @@
      "umidita_notte": null,
      "umidita_giorno": 83,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -883,7 +883,7 @@
      "umidita_notte": null,
      "umidita_giorno": 90,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 4,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -934,7 +934,7 @@
      "umidita_notte": null,
      "umidita_giorno": 71,
      "humidex_notte": null,
-     "humidex_giorno": 9,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1036,7 +1036,7 @@
      "umidita_notte": null,
      "umidita_giorno": 87,
      "humidex_notte": null,
-     "humidex_giorno": 6,
+     "humidex_giorno": 5,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1075,7 +1075,7 @@
   },
   "Valdarno Inf.": {
    "comune": "Empoli",
-   "aggiornamento": "23/12/2026 07:55",
+   "aggiornamento": "23/12/2026 14:31",
    "giorni": [
     {
      "giorno": 1,
@@ -1087,7 +1087,7 @@
      "umidita_notte": null,
      "umidita_giorno": 80,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1189,7 +1189,7 @@
      "umidita_notte": null,
      "umidita_giorno": 82,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1279,7 +1279,7 @@
   },
   "Versilia": {
    "comune": "Massa",
-   "aggiornamento": "23/12/2026 07:55",
+   "aggiornamento": "23/12/2026 14:31",
    "giorni": [
     {
      "giorno": 1,
@@ -1291,7 +1291,7 @@
      "umidita_notte": null,
      "umidita_giorno": 81,
      "humidex_notte": null,
-     "humidex_giorno": 10,
+     "humidex_giorno": 8,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
