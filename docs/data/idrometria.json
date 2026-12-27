@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T06:30:46+00:00",
+ "aggiornato": "2026-12-27T06:35:39+00:00",
  "fonte": "Centro Funzionale Regionale della Toscana (dati non validati)",
  "fonte_url": "https://www.cfr.toscana.it/monitoraggio/stazioni.php?type=idro",
  "nota": "Livelli e portate acquisiti in tempo reale, non sottoposti a validazione ufficiale (fonte CFR).",
@@ -24904,21 +24904,17 @@
     "zona_nome": "Fiora e Albegna-Costa e Giglio",
     "soglia1": null,
     "soglia2": null,
-    "livello": -0.12,
+    "livello": -0.15,
     "portata": null,
     "delta_1h": 0.04,
-    "delta_3h": 0.09,
-    "delta_6h": -0.08,
-    "orario_lettura": "27/12 07.15",
+    "delta_3h": 0.04,
+    "delta_6h": -0.1,
+    "orario_lettura": "27/12 07.30",
     "tendenza": "in aumento",
     "stato": null,
     "lat": 42.48087404,
     "lng": 11.19804401,
     "storico": [
-     [
-      "2026-12-26T23:45:00+01:00",
-      0.02
-     ],
      [
       "2026-12-27T00:00:00+01:00",
       0.03
@@ -25034,6 +25030,10 @@
      [
       "2026-12-27T07:15:00+01:00",
       -0.12
+     ],
+     [
+      "2026-12-27T07:30:00+01:00",
+      -0.15
      ]
     ]
    },
