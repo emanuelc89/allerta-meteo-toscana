@@ -106,7 +106,7 @@
   },
   "Arno-Firenze": {
    "comune": "Firenze",
-   "aggiornamento": "28/12/2026 14:25",
+   "aggiornamento": "28/12/2026 14:22",
    "giorni": [
     {
      "giorno": 1,
@@ -1036,7 +1036,7 @@
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 5,
+     "humidex_giorno": 6,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
@@ -1075,7 +1075,7 @@
   },
   "Valdarno Inf.": {
    "comune": "Empoli",
-   "aggiornamento": "28/12/2026 14:25",
+   "aggiornamento": "28/12/2026 14:22",
    "giorni": [
     {
      "giorno": 1,
