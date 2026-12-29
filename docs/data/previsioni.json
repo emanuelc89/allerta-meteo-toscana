@@ -667,7 +667,7 @@
   },
   "Ombrone Gr-Alto": {
    "comune": "Siena",
-   "aggiornamento": "29/12/2026 07:52",
+   "aggiornamento": "29/12/2026 13:56",
    "giorni": [
     {
      "giorno": 1,
@@ -679,7 +679,7 @@
      "umidita_notte": null,
      "umidita_giorno": 92,
      "humidex_notte": null,
-     "humidex_giorno": 8,
+     "humidex_giorno": 7,
      "humidex_notte_etichetta": null,
      "humidex_giorno_etichetta": "nessun disagio",
      "caldo_stimato": false
